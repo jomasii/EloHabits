@@ -23,6 +23,8 @@ As causas da retrospectiva 01 eram hipóteses nas etapas 3 a 5. O autor confirmo
 5. **Um defeito passou pelo CI.** O cliente do app mandava `Content-Type: application/json` em POST sem corpo, e "Criar dupla" falhava no celular. Os testes do app usavam `fetch` falso e não viam o erro. O primeiro teste no celular, em 10/11, pegou o defeito. A correção levou 3 min e chegou à `main` 477,8 h depois.
 6. **MVP de ponta a ponta em 30/11.** Cadastro, dupla, hábito, check-in dos dois e mascote Feliz com streak 1 (`docs/evidencias/teste-ponta-a-ponta.md`).
 7. **Escopo cortado.** O dashboard de consistência (#8) foi cortado por prazo. O cartão estava em Done por engano e foi reaberto em 30/11.
+8. **Sem daily meeting.** O autor não participou das dailies de 18, 23 e 25/11. Como o projeto é solo, não houve reunião de time para relatar andamento.
+9. **README não testado por terceiro.** A T8 pede que alguém de fora siga o README e cronometre. Isso não foi feito. O README foi seguido só pelo autor e pelo CI: o job `compose-smoke` sobe o projeto do zero a cada PR.
 
 ## Evolução do processo, com dados
 
@@ -76,4 +78,5 @@ Base: `docs/uso-de-ia.md`.
 
 - A amostra é pequena: um autor, 7 deployments, 3 itens no mapa.
 - Parte dos tempos de processamento vem dos logs locais do Claude Code e é estimada (`docs/fluxo-de-valor.md`).
+- O tempo de "menos de 10 minutos" do README não foi medido com uma pessoa de fora.
 - O quadro e o log de fluxo foram completados em 30/11 a partir das datas do GitHub, não no momento de cada evento.
