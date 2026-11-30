@@ -77,6 +77,7 @@ Base: `docs/uso-de-ia.md`.
 ## Limitações
 
 - A amostra é pequena: um autor, 7 deployments, 3 itens no mapa.
+- As métricas foram fechadas depois do merge do #26, às 12:22 de 30/11. Os PRs de documentação mergeados depois (#38 e o desta retrospectiva) não entram na contagem.
 - Parte dos tempos de processamento vem dos logs locais do Claude Code e é estimada (`docs/fluxo-de-valor.md`).
 - O tempo de "menos de 10 minutos" do README não foi medido com uma pessoa de fora.
 - O quadro e o log de fluxo foram completados em 30/11 a partir das datas do GitHub, não no momento de cada evento.
