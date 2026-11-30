@@ -59,6 +59,17 @@ Vídeo de demonstração: _em breve_.
 
 Mais detalhes (hot reload, testes, comandos) em [docs/COMO-RODAR.md](docs/COMO-RODAR.md).
 
+## Entregas da Sprint 2
+
+| Critério | Onde |
+| :--- | :--- |
+| CI e proteção da `main` | [`.github/workflows/`](.github/workflows/) · PR bloqueado de propósito: [#22](https://github.com/jomasii/EloHabits/pull/22) · [docs/evidencias/protecao-main.md](docs/evidencias/protecao-main.md) |
+| `docker compose` do zero | [`compose.yaml`](compose.yaml) · job `compose-smoke` no CI |
+| Métricas DORA | [docs/metricas-02.md](docs/metricas-02.md) · reproduzir com `bash scripts/dora.sh` |
+| Fluxo de valor, gargalo e melhoria (T7) | [docs/fluxo-de-valor.md](docs/fluxo-de-valor.md) |
+| MVP de ponta a ponta | [docs/evidencias/teste-ponta-a-ponta.md](docs/evidencias/teste-ponta-a-ponta.md) |
+| Retrospectivas e uso de IA | [docs/retrospectiva-01.md](docs/retrospectiva-01.md) · [docs/retrospectiva-02.md](docs/retrospectiva-02.md) · [docs/uso-de-ia.md](docs/uso-de-ia.md) |
+
 ## Mapa do repositório
 
 | Caminho | Conteúdo |
@@ -72,6 +83,6 @@ Mais detalhes (hot reload, testes, comandos) em [docs/COMO-RODAR.md](docs/COMO-R
 | `scripts/` | `smoke-compose.sh` (smoke test) e `dora.sh` (métricas) |
 | `docs/` | Proposta, spec, plano, métricas, fluxo de valor, retrospectivas, uso de IA |
 | `docs/decisoes/` | ADRs |
-| `docs/evidencias/` | Evidências (proteção da `main`) |
+| `docs/evidencias/` | Evidências (proteção da `main`, teste de ponta a ponta) |
 | `processo/` | Acordo de processo e backlog |
 | `.github/workflows/` | CI (`verificar`, `docker`, `compose-smoke`, `app`) |
